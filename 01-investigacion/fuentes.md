@@ -1,16 +1,25 @@
 # Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity:**
-
+https://simpl.ai/app/chat/b714ef33-01cf-42ed-ac63-863335b5a57e
 ---
 
 ## Búsqueda 1
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** Marco normativo de la obligatoriedad del nivel secundario y del acompañamiento de las trayectorias escolares, y rol del preceptor (puntos de partida: Ley 26.206 y Ley 26.061; verificalos y buscá también la normativa de Misiones).
+- **Dato obtenido:** La Ley de Educación Nacional N.º 26.206 establece que la educación es obligatoria en Argentina desde los cuatro años hasta la finalización del nivel secundario. Esta ley busca garantizar el acceso y permanencia de todos los estudiantes en el sistema educativo, promoviendo trayectorias escolares completas y de calidad. (argentina.gob.ar) La Ley N.º 26.061, conocida como la Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes, complementa esta obligación al reconocer a los adolescentes como sujetos de derecho, enfatizando su derecho a la educación y al acompañamiento en sus trayectorias escolares. Esta ley subraya la responsabilidad del Estado y la sociedad en la protección y promoción de los derechos de los menores, incluyendo su derecho a una educación de calidad. En la provincia de Misiones, el Consejo General de Educación ha implementado regulaciones específicas para fortalecer la educación secundaria. La Resolución N.º 365/23 del Consejo General de Educación de Misiones, que adhiere al Régimen Académico Marco para el Nivel de Educación Secundaria, establece pautas para la organización de las actividades estudiantiles y las exigencias académicas, con el objetivo de garantizar trayectorias escolares continuas y completas. (cgepm.gov.ar) El Régimen Académico Marco para el Nivel de Educación Secundaria de Misiones, establecido por la Resolución N.º 076/22 del Ministerio de Educación, Ciencia y Tecnología, regula las actividades de los estudiantes y las exigencias académicas, buscando garantizar trayectorias escolares continuas y completas. (cgepm.gov.ar) En este contexto, el preceptor desempeña un rol fundamental en el acompañamiento de las trayectorias escolares. Según el artículo 32 de la Ley de Educación Nacional, el Consejo Federal de Educación debe establecer disposiciones para que las jurisdicciones garanticen alternativas de acompañamiento de la trayectoria escolar de los jóvenes, tales como tutores y coordinadores de curso, fortaleciendo el proceso educativo individual y grupal de los alumnos. (argentina.gob.ar) Por lo tanto, el preceptor en Misiones tiene la responsabilidad de apoyar y orientar a los estudiantes en su recorrido educativo, asegurando que cumplan con los requisitos académicos y promoviendo su bienestar integral. Este acompañamiento es esencial para prevenir la deserción escolar y fomentar el éxito académico de los jóvenes. TEXTO ORIGINAL - Ley 26206 - LEY DE EDUCACION NACIONAL | Argentina.gob.ar
+Resoluciones 076/22 MECyT - 365/23 CGE Ver las fuentes
 
 ## Búsqueda 2
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** Ingreso y adaptación a 1.º año: factores de riesgo de abandono y señales de alerta.
+- **Dato obtenido:** El ingreso y adaptación al 1.º año de la escuela secundaria es un momento clave en la trayectoria educativa de los estudiantes. En esta etapa, existen diversos factores de riesgo y señales de alerta que pueden indicar un mayor riesgo de abandono escolar. Conocerlos permite implementar estrategias de acompañamiento oportuno para evitar la deserción. Factores de riesgo de abandono escolar en 1.º año Cambios en el entorno educativo: Pasar de la escuela primaria al secundario implica mayor exigencia académica, nuevos docentes, y adaptación a diferentes dinámicas escolares. La falta de preparación para este cambio puede generar inseguridad. Dificultades académicas: Bajo rendimiento, dificultades en la comprensión o ejecución de tareas, y problemas para organizar el estudio aumentan la frustración. Problemas socioeconómicos: Situaciones como la pobreza, trabajo infantil, situaciones familiares complicadas o falta de recursos para materiales escolares afectan la continuidad. Falta de apoyo familiar: Poco acompañamiento o desinterés por parte de la familia puede disminuir la motivación del estudiante. Problemas emocionales o de salud mental: Ansiedad, baja autoestima, estrés o problemas emocionales derivados del entorno o dificultades en la adaptación. Escasa vinculación con la escuela: No establecer relaciones positivas con compañeros, docentes o preceptores puede llevar a la exclusión y falta de sentido de pertenencia. Presencia de conductas de riesgo: Consumo de sustancias, conductas disruptivas o faltas frecuentes son señales relevantes. Señales de alerta
+Ausentismo frecuente o prolongado sin justificación.
+Reiteradas bajas calificaciones o desaprobaciones.
+Cambios en el comportamiento, como retraimiento o agresividad.
+Falta de interés en las actividades escolares.
+Expresiones de frustración o sentimientos negativos respecto a la escuela.
+Problemas de convivencia con otros estudiantes o docentes.
+Señales de estrés o ansiedad evidentes (llanto, irritabilidad, aislamiento).
+Detección temprana de estos factores y señales permite a preceptores y docentes diseñar intervenciones de acompañamiento para favorecer la permanencia y éxito escolar. Es fundamental generar un ambiente escolar inclusivo y de apoyo que facilite la adaptación al nuevo ciclo educativo.
 
 ## Búsqueda 3
 - **Pregunta que hice:**
