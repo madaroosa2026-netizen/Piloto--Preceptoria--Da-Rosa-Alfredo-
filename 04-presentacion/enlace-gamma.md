@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Preceptoria-y-convivencia-digital-porr1if4afvae9c
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
